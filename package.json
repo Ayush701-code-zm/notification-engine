@@ -1,0 +1,31 @@
+{
+  "name": "notification-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scheduled multi-channel notification and fallback engine",
+  "scripts": {
+    "dev:api": "tsx watch src/server.ts",
+    "dev:worker": "tsx watch src/worker.ts",
+    "dev:web": "npm run dev --prefix client",
+    "build:web": "npm run build --prefix client",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  },
+  "dependencies": {
+    "bullmq": "^6.7.14",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ioredis": "^6.1.1",
+    "knex": "^3.3.0",
+    "mysql2": "^3.26.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
